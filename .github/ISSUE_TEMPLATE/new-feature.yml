@@ -1,0 +1,29 @@
+name: 新增功能规格
+description: 提出可复用的产品功能规格
+title: "[Feature] "
+labels: ["feature"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: 功能名称
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: 用户价值与问题
+    validations:
+      required: true
+  - type: textarea
+    id: flow
+    attributes:
+      label: 主流程与边界
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收标准
+    validations:
+      required: true
