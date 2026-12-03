@@ -1,0 +1,27 @@
+name: 新增产品观察
+description: 提交有来源依据的产品观察
+title: "[Observation] "
+labels: ["observation"]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: 产品
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 官方来源 URL
+    validations:
+      required: true
+  - type: textarea
+    id: facts
+    attributes:
+      label: 可观察事实与复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: 局限与待验证项
