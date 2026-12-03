@@ -1,0 +1,27 @@
+# ProductAtlas 目录
+
+## 产品
+- ChatGPT — `products/chatgpt/product.md`
+- Claude — `products/claude/product.md`
+- Gemini — `products/gemini/product.md`
+- Microsoft Copilot — `products/microsoft-copilot/product.md`
+- Perplexity — `products/perplexity/product.md`
+- Grok — `products/grok/product.md`
+- Kimi — `products/kimi/product.md`
+- Cursor — `products/cursor/product.md`
+
+## 功能规格
+AI 助手与聊天界面功能集中在 `features/ai-assistant/`。每项规格描述用户价值、触发条件、主流程、状态、边界、异常和验收标准。
+
+## 交互模式
+- PAT-001 渐进式披露
+- PAT-002 消息锚点导航
+- PAT-003 可展开活动卡片
+- PAT-004 并列工作区
+- PAT-005 从消息分支
+
+## 组合包
+- AI Chat Workspace：`kits/ai-chat-workspace/README.md`
+
+## 证据原则
+观察记录描述某产品在特定日期可见的行为；功能规格是跨产品抽象，不应将推测写成产品事实。尚未核实的能力必须明确标注 `needs-verification`。
