@@ -11,7 +11,8 @@
 - Cursor — `products/cursor/product.md`
 
 ## 功能规格
-AI 助手与聊天界面功能集中在 `features/ai-assistant/`。每项规格描述用户价值、触发条件、主流程、状态、边界、异常和验收标准。
+- AI 助手与聊天界面：`features/ai-assistant/`
+- Agent 接入与任务协作：`features/agent-integration/`
 
 ## 交互模式
 - PAT-001 渐进式披露
@@ -19,6 +20,9 @@ AI 助手与聊天界面功能集中在 `features/ai-assistant/`。每项规格�
 - PAT-003 可展开活动卡片
 - PAT-004 并列工作区
 - PAT-005 从消息分支
+- PAT-006 事件驱动任务汇报
+- PAT-007 主 Agent 负责与子任务委托
+- PAT-008 检查点式失败恢复
 
 ## 组合包
 - AI Chat Workspace：`kits/ai-chat-workspace/README.md`
