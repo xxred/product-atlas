@@ -4,7 +4,7 @@
 
 | ID | 核心概念 | 功能规格 | 状态 |
 |---|---|---|---|
-| F-011 | 消息渠道任务交互 | [总览](F-011-messaging-agent-task-orchestration.md) | captured / proposal |
+| F-011 | 消息渠道任务交互 | [总览](F-011-messaging-agent-task-interaction.md) | captured / proposal |
 | F-012 | Task | [Agent 任务管理](F-012-task-management.md) | captured / proposal |
 | F-013 | Run | [Agent 任务执行过程与记录](F-013-run-execution-history.md) | captured / proposal |
 | F-014 | Agent | [Agent 身份、职责与可用状态](F-014-agent-identity-and-status.md) | captured / proposal |
