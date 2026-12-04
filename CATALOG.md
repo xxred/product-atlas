@@ -11,8 +11,8 @@
 - Cursor — `products/cursor/product.md`
 
 ## 功能规格
-- AI 助手与聊天界面：`features/ai-assistant/`
-- Agent 接入与任务协作：`features/agent-integration/`
+- AI 助手与聊天界面：`features/ai-assistant/`（F-001 至 F-010）
+- F-011 消息渠道中的 Agent 任务编排：`features/agent-integration/F-011-messaging-agent-task-orchestration.md`
 
 ## 交互模式
 - PAT-001 渐进式披露
