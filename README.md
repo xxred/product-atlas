@@ -18,11 +18,11 @@ ProductAtlas 收集公开产品的信息与交互案例，将其沉淀为有来�
 
 | 实体 | 目录 | 说明 |
 |---|---|---|
-| Product | `products/` | 产品档案：定位、平台、官方入口、文档和更新渠道 |
-| Observation | `observations/` | 某个时间点观察到的产品能力、变化和证据 |
-| Feature | `features/` | 独立的用户能力及其需求规格、边界和验收标准 |
-| Pattern | `patterns/` | 可跨产品复用的交互与设计模式 |
-| Kit | `kits/` | 面向具体场景组合的一组功能规格 |
+| Product | \`products/\` | 产品档案：定位、平台、官方入口、文档和更新渠道 |
+| Observation | \`observations/\` | 某个时间点观察到的产品能力、变化和证据 |
+| Feature | \`features/\` | 独立的用户能力及其需求规格、边界和验收标准 |
+| Pattern | \`patterns/\` | 可跨产品复用的交互与设计模式 |
+| Kit | \`kits/\` | 面向具体场景组合的一组功能规格 |
 
 一个产品可以关联多个功能，一个功能也可以关联多个产品观察。观察记录保留历史事实，功能规格表达抽象后的需求，不互相替代。
 
@@ -30,6 +30,7 @@ ProductAtlas 收集公开产品的信息与交互案例，将其沉淀为有来�
 
 - [产品目录](CATALOG.md)
 - [AI 聊天界面功能目录](features/ai-assistant/README.md)
+- [消息渠道中的 Agent 任务交互](features/agent-integration/README.md)
 - [AI Chat Workspace 功能组合包](kits/ai-chat-workspace/README.md)
 - [贡献与维护规范](CONTRIBUTING.md)
 - [Agent 工作规范](AGENTS.md)
@@ -40,12 +41,12 @@ ChatGPT、Claude、Gemini、Microsoft Copilot、Perplexity、Grok、Kimi、Curso
 
 ## 文档状态
 
-- `captured`：已收集，尚未充分核实。
-- `verified`：来源可靠或已通过可重复方式核验。
-- `spec-ready`：功能规格、边界和验收标准已具备评审条件。
-- `deprecated`：不再推荐或已过时；保留历史记录。
+- \`captured\`：已收集，尚未充分核实。
+- \`verified\`：来源可靠或已通过可重复方式核验。
+- \`spec-ready\`：功能规格、边界和验收标准已具备评审条件。
+- \`deprecated\`：不再推荐或已过时；保留历史记录。
 
-成熟度 `maturity` 与文档状态 `status` 分开：成熟度描述证据和设计理解程度，状态描述文档维护状态。
+成熟度 \`maturity\` 与文档状态 \`status\` 分开：成熟度描述证据和设计理解程度，状态描述文档维护状态。产品功能提案使用 \`maturity: proposal\`，不能当作已有产品能力的观察证据。
 
 ## 原则
 
@@ -53,9 +54,9 @@ ChatGPT、Claude、Gemini、Microsoft Copilot、Perplexity、Grok、Kimi、Curso
 2. **来源可追溯**：记录官方 URL、发布日期或版本（可获得时）、观察日期和核验状态。
 3. **不复制受版权保护的内容**：以自己的语言总结；截图优先链接到官方来源，不搬运整篇文章或图片。
 4. **不把单一实现当作标准**：多个产品的相似实现可以提高可信度，但仍需说明适用场景和取舍。
-5. **技术无关**：功能规格描述用户价值、行为、状态、边界和验收条件，不绑定具体技术栈。
-6. **避免虚构**：无法确认的信息标为 `unknown` 或 `needs-verification`，不得补猜。
-7. **可直接转化**：每项 `spec-ready` 功能应包含可执行的验收标准。
+5. **功能规格保持技术无关**：描述用户价值、可见行为、状态、边界和验收条件，不写具体架构、接口、数据库结构或技术实现方案。
+6. **避免虚构**：无法确认的信息标为 \`unknown\` 或 \`needs-verification\`，不得补猜。
+7. **可直接转化**：每项 \`spec-ready\` 功能应包含可执行的验收标准。
 
 ## 语言
 
