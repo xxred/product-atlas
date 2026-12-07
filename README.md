@@ -6,6 +6,13 @@ ProductAtlas 收集公开产品的信息与交互案例，将其沉淀为有来�
 
 > 产品是来源，观察是证据，功能是能力抽象，模式是设计规律，Kit 是可复用的需求组合。
 
+## 在线知识库
+
+- 在线阅读：[ProductAtlas 文档站](https://xxred.github.io/product-atlas/)
+- 源码仓库：[xxred/product-atlas](https://github.com/xxred/product-atlas)
+
+文档站由主分支自动构建和发布，源 Markdown 仍以本仓库为唯一维护位置。
+
 ## 目标
 
 - 持续观察 AI 助手、企业软件、协作工具、开发工具和其他数字产品。
@@ -59,6 +66,25 @@ ChatGPT、Claude、Gemini、Microsoft Copilot、Perplexity、Grok、Kimi、Curso
 6. **避免虚构**：无法确认的信息标为 `unknown` 或 `needs-verification`，不得补猜。
 7. **可直接转化**：每项 `spec-ready` 功能应包含可执行的验收标准。
 
-## 语言
+## 本地预览
 
-以中文作为主要说明语言；产品名称、功能 ID、字段名和必要的行业术语保留英文，方便检索和与 Agent 工具协作。
+需要 Python 3.11 或更高版本。
+
+```bash
+python -m pip install -r requirements-docs.txt
+python scripts/prepare_docs.py
+zensical serve
+```
+
+构建静态网站：
+
+```bash
+python scripts/prepare_docs.py
+zensical build --clean --strict
+```
+
+原始 Markdown 保持在现有目录；`.build/` 是本地/CI 临时构建目录，不提交到仓库。
+
+## 自动发布
+
+每次向 `main` 推送或合并 PR 后，GitHub Actions 会先执行目录 ID 校验，再构建静态网站。主分支构建成功后自动部署到 GitHub Pages；PR 只执行校验和构建，不发布网站。

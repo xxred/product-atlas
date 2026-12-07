@@ -1,0 +1,2 @@
+# Pin the documentation builder so local and CI builds are reproducible.
+zensical==0.1.3

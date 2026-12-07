@@ -1,0 +1,26 @@
+[project]
+site_name = "ProductAtlas"
+site_description = "产品能力观察、交互模式归纳与可复用功能规格知识库"
+site_url = "https://xxred.github.io/product-atlas/"
+site_author = "ProductAtlas"
+repo_url = "https://github.com/xxred/product-atlas"
+docs_dir = ".build/docs"
+site_dir = ".build/site"
+use_directory_urls = true
+
+# Templates are valuable reference pages in the knowledge base.
+# Zensical excludes a top-level templates/ directory by default.
+exclude_docs = """
+!/templates/
+"""
+
+[project.theme]
+language = "zh"
+features = [
+  "navigation.instant",
+  "navigation.sections",
+  "navigation.expand",
+  "navigation.path",
+  "navigation.tracking",
+  "search.highlight",
+]
