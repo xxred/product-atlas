@@ -9,10 +9,12 @@
 - Grok — `products/grok/product.md`
 - Kimi — `products/kimi/product.md`
 - Cursor — `products/cursor/product.md`
+- OpenAgentRuntime (OAR) — `products/oar/product.md`
 
 ## 功能规格
 - AI 助手与聊天界面：`features/ai-assistant/`（F-001 至 F-010）
 - 消息渠道中的 Agent 任务交互：`features/agent-integration/`（F-011 至 F-017）
+- Coding Agent Runtime 集成与控制：`features/agent-runtime/`（F-018 至 F-025）
 
 ## 交互模式
 - PAT-001 渐进式披露
