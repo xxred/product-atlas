@@ -39,13 +39,14 @@ ProductAtlas 收集公开产品的信息与交互案例，将其沉淀为有来�
 - [AI 聊天界面功能目录](features/ai-assistant/README.md)
 - [消息渠道中的 Agent 任务交互](features/agent-integration/README.md)
 - [OpenAgentRuntime 产品能力](features/agent-runtime/README.md)
+- [Agent 开发执行环境功能](features/agent-development/README.md)
 - [AI Chat Workspace 功能组合包](kits/ai-chat-workspace/README.md)
 - [贡献与维护规范](CONTRIBUTING.md)
 - [Agent 工作规范](AGENTS.md)
 
 ## 首批覆盖产品
 
-ChatGPT、Claude、Gemini、Microsoft Copilot、Perplexity、Grok、Kimi、Cursor、OpenAgentRuntime。Cursor 属于 AI 编程产品，其 Agent 对话界面作为相邻领域参考；OpenAgentRuntime 属于 Coding Agent Runtime 开发者接口，按相邻的开发者产品能力单独归档。不同类别不混为一类。
+ChatGPT、Claude、Gemini、Microsoft Copilot、Perplexity、Grok、Kimi、Cursor、OpenAgentRuntime，以及开发者工具方向的 LoopForge、DevPod、Coder、GitHub Codespaces、Docker 和 Nx。Cursor 属于 AI 编程产品，其 Agent 对话界面作为相邻领域参考；OpenAgentRuntime 属于 Coding Agent Runtime 开发者接口；LoopForge、DevPod、Coder、Codespaces、Docker 和 Nx 用于观察 Agent 开发执行环境相关的产品能力。不同类别不混为一类。
 
 ## 文档状态
 
