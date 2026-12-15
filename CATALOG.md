@@ -10,11 +10,18 @@
 - [Kimi](products/kimi/product.md)
 - [Cursor](products/cursor/product.md)
 - [OpenAgentRuntime (OAR)](products/oar/product.md)
+- [LoopForge](products/loopforge/product.md)
+- [DevPod](products/devpod/product.md)
+- [Coder](products/coder/product.md)
+- [GitHub Codespaces](products/github-codespaces/product.md)
+- [Docker](products/docker/product.md)
+- [Nx](products/nx/product.md)
 
 ## 功能规格
 - [AI 助手与聊天界面](features/ai-assistant/README.md)（F-001 至 F-010）
 - [消息渠道中的 Agent 任务交互](features/agent-integration/README.md)（F-011 至 F-017）
 - [Coding Agent Runtime 集成与控制](features/agent-runtime/README.md)（F-018 至 F-025）
+- [Agent 开发执行环境](features/agent-development/README.md)（F-026 至 F-033）
 
 ## 产品观察
 - [2026 年 12 月 3 日：ChatGPT](observations/2026/2026-12-03-chatgpt.md)
@@ -29,6 +36,12 @@
 - [2026 年 12 月 7 日：OAR Runtime 安装、账户与模型](observations/2026/2026-12-07-oar-runtime-setup.md)
 - [2026 年 12 月 7 日：OAR 会话、控制与执行事件](observations/2026/2026-12-07-oar-session-records.md)
 - [2026 年 12 月 7 日：OAR 能力清单、配置与扩展](observations/2026/2026-12-07-oar-extensions.md)
+- [2026 年 12 月 15 日：LoopForge 工作区与执行环境](observations/2026/2026-12-15-loopforge-development-workspaces.md)
+- [2026 年 12 月 15 日：DevPod 开发环境](observations/2026/2026-12-15-devpod-workspaces.md)
+- [2026 年 12 月 15 日：Coder 工作区](observations/2026/2026-12-15-coder-workspaces.md)
+- [2026 年 12 月 15 日：GitHub Codespaces](observations/2026/2026-12-15-github-codespaces.md)
+- [2026 年 12 月 15 日：Docker Compose 与 BuildKit](observations/2026/2026-12-15-docker-development-resources.md)
+- [2026 年 12 月 15 日：Nx 任务缓存](observations/2026/2026-12-15-nx-task-cache.md)
 
 ## 交互模式
 - [PAT-001 渐进式披露](patterns/PAT-001-progressive-disclosure.md)
@@ -39,6 +52,9 @@
 - [PAT-006 按任务进展触发汇报](patterns/PAT-006-event-driven-task-reporting.md)
 - [PAT-007 明确主责与协作关系](patterns/PAT-007-primary-agent-delegation.md)
 - [PAT-008 可理解的任务中断与续办](patterns/PAT-008-checkpointed-failure-recovery.md)
+- [PAT-009 按执行范围隔离服务与访问入口](patterns/PAT-009-run-scoped-service-access.md)
+- [PAT-010 工作区隔离与缓存分层复用](patterns/PAT-010-reusable-cache-with-isolated-workspaces.md)
+- [PAT-011 停止、保留与销毁分离](patterns/PAT-011-stop-preserve-and-destroy.md)
 
 ## 组合包
 - [AI Chat Workspace](kits/ai-chat-workspace/README.md)
